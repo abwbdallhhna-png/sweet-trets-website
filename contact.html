@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>حلويات سويت تريتس | تواصل معنا</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-category="contact">
+  <header>
+    <a href="index.html" class="logo">Sweet Treats</a>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="cupcakes.html">كب كيك</a>
+      <a href="donuts.html">دونات</a>
+      <a href="waffles.html">وافل</a>
+      <a href="cheesecake.html">تشيز كيك</a>
+      <a href="contact.html" class="active">تواصل معنا</a>
+    </nav>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="ابحث في كل المتجر...">
+    </div>
+  </header>
+
+  <main>
+    <div id="productsContainer" class="products-grid" style="margin-bottom: 25px;"></div>
+
+    <h2 class="section-title">تواصل معنا لطلبات المناسبات</h2>
+    <div class="contact-box">
+      <form onsubmit="event.preventDefault(); alert('تم إرسال رسالتك بنجاح!');">
+        <label>الاسم</label>
+        <input type="text" required placeholder="اكتبي اسمك">
+
+        <label>رقم الموبايل أو الإيميل</label>
+        <input type="text" required placeholder="مثال: 010xxxxxxxx">
+
+        <label>تفاصيل الطلب</label>
+        <textarea rows="4" required placeholder="عدد القطع والنكهات المطلوبة..."></textarea>
+
+        <button type="submit" class="btn">إرسال الطلب</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>© 2026 Sweet Treats - جميع الحقوق محفوظة</footer>
+  <script src="script.js"></script>
+</body>
+</html>
